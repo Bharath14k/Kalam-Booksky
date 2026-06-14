@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalam Booksky </title>
+    <link rel="stylesheet" href="kalam.css">
+</head>
+<body>
+    
+    <div class="title">
+        <h1>Kalam Booksky</h1>
+    </div>
+    <div class="container">
+        <div class="book-container">
+            <h2>WINGS OF FIRE</h2>
+            <h4>Arun Tiwari</h4>
+            <p>The book describes Kalam's journey from a humble childhood in Rameswaram to becoming a renowned scientist and the President of India. It highlights his hard work, dedication, and passion for learning. The book also explains India's achievements in space and missile technology and the challenges faced during his career. Wings of Fire inspires readers to dream big, stay determined, and never give up. It is a motivational book that teaches valuable life lessons and encourages success through perseverance and commitment.</p>
+            <button onclick="deletebook(event)">Delete</button>
+        </div>
+    </div>
+    <div class="popup-overlay"></div>
+    <div class="popup-box">
+        <h2>Add Book</h2>
+        <form>
+            <input type="text" placeholder="Book title" id="book-title-input">
+            <input type="text" placeholder="Book Author" id="book-author-input">
+            <textarea placeholder="Short-Description" id="book-description-input"></textarea>
+            <button id="add-book">Add</button>
+            <button id="Cancel-popup">Cancel</button>
+        </form>
+    </div>
+
+
+    <button class="add-btn" id="add-poppup-btn">+</button>
+    <Script src="kalam.js"></Script>
+</body>
+</html>
